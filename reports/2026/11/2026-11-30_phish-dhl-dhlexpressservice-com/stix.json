@@ -1,0 +1,226 @@
+{
+  "type": "bundle",
+  "id": "bundle--b897661d-fead-5762-983f-e6f50ebf0680",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "FukuroCTI",
+      "identity_class": "individual"
+    },
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+      "created": "2017-01-20T00:00:00.000Z",
+      "definition_type": "tlp",
+      "name": "TLP:WHITE",
+      "definition": {
+        "tlp": "white"
+      }
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+      "name": "Phishing: Spearphishing Link",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002",
+          "url": "https://attack.mitre.org/techniques/T1566/002/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a",
+      "name": "Acquire Infrastructure: Domains",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.001",
+          "url": "https://attack.mitre.org/techniques/T1583/001/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--1741191f-e8d2-5ce8-ac3a-5d2df67925a6",
+      "name": "domain: dhlexpressservice.com",
+      "description": "Investigated indicator. Fukuro verdict: malicious (score -37)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'dhlexpressservice.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T00:00:00.000Z",
+      "valid_until": "2027-02-28T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--f2fa03d0-1a64-5cab-8514-f56ff2dccee2",
+      "name": "ipv4: 74.50.90.187",
+      "description": "Resolved IP of dhlexpressservice.com",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '74.50.90.187']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T00:00:00.000Z",
+      "valid_until": "2026-12-14T00:00:00.000Z",
+      "confidence": 30,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--714af94b-7667-5a1f-9c1a-de7f4f559038",
+      "name": "url: https://dhlexpressservice.com/",
+      "description": "Final landing page",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://dhlexpressservice.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T00:00:00.000Z",
+      "valid_until": "2026-12-30T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--5fd99e84-c259-5ae0-87c1-a63aeeb3bcc9",
+      "name": "url: https://dhlexpressservice.com/track",
+      "description": "Page reached from the landing page (continue step)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://dhlexpressservice.com/track']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T00:00:00.000Z",
+      "valid_until": "2026-12-30T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "relationship--a84d8dbb-0c91-52bd-9779-e43dcd4f7ac3",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--1741191f-e8d2-5ce8-ac3a-5d2df67925a6",
+      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "relationship--092c8800-dd0e-58ef-ba81-aa07f57c43bc",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--1741191f-e8d2-5ce8-ac3a-5d2df67925a6",
+      "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "created": "2026-11-30T00:00:00.000Z",
+      "modified": "2026-11-30T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "report--6860621a-1df9-5c5a-bfd3-d83a42a2550d",
+      "name": "Phishing lure impersonating DHL",
+      "published": "2026-11-30T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--1741191f-e8d2-5ce8-ac3a-5d2df67925a6",
+        "indicator--f2fa03d0-1a64-5cab-8514-f56ff2dccee2",
+        "indicator--714af94b-7667-5a1f-9c1a-de7f4f559038",
+        "indicator--5fd99e84-c259-5ae0-87c1-a63aeeb3bcc9",
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+      ]
+    }
+  ]
+}
