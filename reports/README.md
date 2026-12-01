@@ -4,10 +4,11 @@ Threat hunting reports on IPs, domains, URLs, file hashes and QR codes, newest f
 
 <!-- fukuro-index:start -->
 
-**10 reports**, newest first.
+**11 reports**, newest first.
 
 | Date | Finding | Subject | Verdict | Report |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 | Phishing lure impersonating Microsoft | `o356[.]ee` | malicious | [report](2026/12/2026-12-01_phish-microsoft-o356-ee/report.md) |
 | 2026-12-01 | Phishing lure impersonating CIMB | `cimb-learning-prototype[.]vercel[.]app` | malicious | [report](2026/12/2026-12-01_phish-cimb-vercel-app/report.md) |
 | 2026-11-30 | Phishing lure impersonating DHL | `dhlexpressservice[.]com` | malicious | [report](2026/11/2026-11-30_phish-dhl-dhlexpressservice-com/report.md) |
 | 2026-10-13 | Suspicious url | `gmi[.]edu[.]my` | suspicious | [report](2026/10/2026-10-13_url-gmi-edu-my/report.md) |

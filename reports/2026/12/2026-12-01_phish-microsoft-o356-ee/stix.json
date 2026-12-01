@@ -1,0 +1,240 @@
+{
+  "type": "bundle",
+  "id": "bundle--59c02fe9-81fa-572b-8598-169794e20634",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "FukuroCTI",
+      "identity_class": "individual"
+    },
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+      "created": "2017-01-20T00:00:00.000Z",
+      "definition_type": "tlp",
+      "name": "TLP:WHITE",
+      "definition": {
+        "tlp": "white"
+      }
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+      "name": "Phishing: Spearphishing Link",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002",
+          "url": "https://attack.mitre.org/techniques/T1566/002/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+      "name": "Phishing for Information: Spearphishing Link",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1598.003",
+          "url": "https://attack.mitre.org/techniques/T1598/003/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a",
+      "name": "Acquire Infrastructure: Domains",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.001",
+          "url": "https://attack.mitre.org/techniques/T1583/001/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
+      "name": "url: http://microsoft.o356.ee/0ekxrgqe64d9e4vz",
+      "description": "Investigated indicator. Fukuro verdict: malicious (score -35)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'http://microsoft.o356.ee/0ekxrgqe64d9e4vz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z",
+      "valid_until": "2026-12-31T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--1e85c442-e785-570e-9864-95a0b521fa64",
+      "name": "ipv4: 46.226.143.54",
+      "description": "Resolved IP of http://microsoft.o356.ee/0ekxrgqe64d9e4vz",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '46.226.143.54']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z",
+      "valid_until": "2026-12-15T00:00:00.000Z",
+      "confidence": 30,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--ef23a4e2-3662-5581-88be-e7d4875334ce",
+      "name": "domain: microsoft.o356.ee",
+      "description": "Domain of the investigated link",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'microsoft.o356.ee']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z",
+      "valid_until": "2027-03-01T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "lure-domain"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "relationship--036329a7-8706-5ac8-8210-6267541c5e34",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
+      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "relationship--5f0a8bf6-f11d-54c0-9770-19481b68eb7d",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
+      "target_ref": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "relationship--33748f17-9803-5f5f-9c04-3ff52f6f69c9",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
+      "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "report--191b99ae-ebaf-5957-b7a6-2562f06e8153",
+      "name": "Phishing lure impersonating Microsoft",
+      "published": "2026-12-01T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--d0fff7e8-1fc2-5e44-bd66-0fe7f416f975",
+        "indicator--1e85c442-e785-570e-9864-95a0b521fa64",
+        "indicator--ef23a4e2-3662-5581-88be-e7d4875334ce",
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+      ]
+    }
+  ]
+}
