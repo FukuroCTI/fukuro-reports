@@ -1,0 +1,292 @@
+{
+  "type": "bundle",
+  "id": "bundle--97062ab3-0834-5ec5-9b2d-9c83fa27028f",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "FukuroCTI",
+      "identity_class": "individual"
+    },
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+      "created": "2017-01-20T00:00:00.000Z",
+      "definition_type": "tlp",
+      "name": "TLP:WHITE",
+      "definition": {
+        "tlp": "white"
+      }
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+      "name": "Phishing: Spearphishing Link",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002",
+          "url": "https://attack.mitre.org/techniques/T1566/002/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+      "name": "Phishing for Information: Spearphishing Link",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1598.003",
+          "url": "https://attack.mitre.org/techniques/T1598/003/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a",
+      "name": "Acquire Infrastructure: Domains",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.001",
+          "url": "https://attack.mitre.org/techniques/T1583/001/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "resource-development"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+      "name": "url: https://tng-pocket-claim.vxm-my.com/",
+      "description": "Investigated indicator. Fukuro verdict: malicious (score -9)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://tng-pocket-claim.vxm-my.com/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "valid_until": "2027-01-02T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--a4bb769f-10bc-5049-843b-5eeee9f23674",
+      "name": "ipv4: 172.67.216.152",
+      "description": "Resolved IP of https://tng-pocket-claim.vxm-my.com/",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '172.67.216.152']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "valid_until": "2026-12-17T00:00:00.000Z",
+      "confidence": 30,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--8c7a975d-15a7-5445-953b-2b65b65c63c6",
+      "name": "domain: tng-pocket-claim.vxm-my.com",
+      "description": "Domain of the investigated link",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'tng-pocket-claim.vxm-my.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "valid_until": "2027-03-03T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "lure-domain"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--ce62a4f5-aaef-5c85-83a6-b416f7f90080",
+      "name": "ipv4: 104.21.75.71",
+      "description": "Server IP of the landing page. Shared hosting and CDNs mean blocking it may hit other sites",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '104.21.75.71']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "valid_until": "2026-12-17T00:00:00.000Z",
+      "confidence": 30,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--8b92ee54-403f-5808-91bf-940055af7fab",
+      "name": "url: https://tng-pocket-claim.vxm-my.com/login.php",
+      "description": "Page reached from the landing page (continue step)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://tng-pocket-claim.vxm-my.com/login.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "valid_until": "2027-01-02T00:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "relationship--3b23124e-6da9-56a0-a025-889c10124e66",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "relationship--340b5567-be1b-5182-b488-8e1ace7d838a",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+      "target_ref": "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "relationship--67e23d50-dcd5-5f0d-8245-12c888c5140c",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+      "target_ref": "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "report--a994d466-316e-5a3d-8326-bc465b494057",
+      "name": "Phishing lure impersonating Touch 'n Go",
+      "published": "2026-12-03T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--216baa0f-3c4a-5105-ab43-b39ef560c010",
+        "indicator--a4bb769f-10bc-5049-843b-5eeee9f23674",
+        "indicator--8c7a975d-15a7-5445-953b-2b65b65c63c6",
+        "indicator--ce62a4f5-aaef-5c85-83a6-b416f7f90080",
+        "indicator--8b92ee54-403f-5808-91bf-940055af7fab",
+        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
+        "attack-pattern--497132f3-9146-5c0a-b0ce-33c38a8538d7",
+        "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
+      ]
+    }
+  ]
+}
