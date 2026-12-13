@@ -2,7 +2,9 @@
 
 Malaysia-focused threat hunting reports on IPs, domains, URLs, file hashes and QR codes, with a focus on Malaysian brands, organisations and payment apps.
 
-Browse the reports: [reports/](reports/README.md)
+Browse the reports: [reports/](reports/README.md) (Malaysia)
+
+Microsoft phishing, kept separate: [microsoft/](microsoft/README.md)
 
 ## What each report contains
 

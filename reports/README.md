@@ -4,13 +4,12 @@ Threat hunting reports on IPs, domains, URLs, file hashes and QR codes, newest f
 
 <!-- fukuro-index:start -->
 
-**13 reports**, newest first.
+**12 reports**, newest first.
 
 | Date | Finding | Subject | Verdict | Report |
 | --- | --- | --- | --- | --- |
 | 2026-12-07 | Phishing lure impersonating RHB | `rhbbank[.]pics` | malicious | [report](2026/12/2026-12-07_phish-rhb-rhbbank-pics/report.md) |
 | 2026-12-03 | Phishing lure impersonating Touch 'n Go | `vxm-my[.]com` | malicious | [report](2026/12/2026-12-03_phish-touch-n-go-vxm-my-com/report.md) |
-| 2026-12-01 | Phishing lure impersonating Microsoft | `o356[.]ee` | malicious | [report](2026/12/2026-12-01_phish-microsoft-o356-ee/report.md) |
 | 2026-12-01 | Phishing lure impersonating CIMB | `cimb-learning-prototype[.]vercel[.]app` | malicious | [report](2026/12/2026-12-01_phish-cimb-vercel-app/report.md) |
 | 2026-11-30 | Phishing lure impersonating DHL | `dhlexpressservice[.]com` | malicious | [report](2026/11/2026-11-30_phish-dhl-dhlexpressservice-com/report.md) |
 | 2026-10-13 | Suspicious url | `gmi[.]edu[.]my` | suspicious | [report](2026/10/2026-10-13_url-gmi-edu-my/report.md) |
