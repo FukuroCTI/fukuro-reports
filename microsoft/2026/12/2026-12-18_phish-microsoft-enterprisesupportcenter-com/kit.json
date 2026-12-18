@@ -1,0 +1,19 @@
+{
+  "about": "FukuroCTI phishing-kit fingerprint and relation features (lib/kitprint.js, lib/relations.js)",
+  "fingerprint": {
+    "v": 1,
+    "dom": "25bad90d",
+    "size": 22,
+    "mh": [ 37044686, 16315700, 211018146, 164738888, 3537534, 22483833, 150019178, 41385529, 87298511, 241005526, 18283822, 62720352, 119727954, 190270729, 31584633, 24330728, 12144449, 103495709, 277347564, 125606135, 8781590, 5626332, 88076741, 214944712, 27285820, 14180807, 20145637, 130147973, 289444069, 4678607, 2731385, 132609172 ],
+    "assets": []
+  },
+  "features": [
+    {
+      "kind": "landing",
+      "key": "enterprisesupportcenter.com",
+      "label": "Lands on enterprisesupportcenter.com",
+      "strength": "strong"
+    }
+  ],
+  "related": []
+}
