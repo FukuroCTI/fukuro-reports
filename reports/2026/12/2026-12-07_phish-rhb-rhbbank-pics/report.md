@@ -1,8 +1,9 @@
 # Fukuro Triage Report
 
 - **Indicator:** `hxxps://rhbbank[.]pics/` (url)
-- **Verdict:** MALICIOUS (score -9)
+- **Verdict:** MALICIOUS (score -7)
 - **Generated:** 2026-12-07 00:15 UTC
+- **Corrected:** 2026-12-28. An earlier version said Spamhaus lists the server's IP address. That was a refused lookup, not a listing, so the line was removed and the score changed from -9 to -7. The verdict is the same.
 - **Sharing:** TLP:CLEAR (published publicly)
 - **Impersonates:** RHB
 - **Resolves to:** `104[.]21[.]79[.]30`
@@ -13,7 +14,6 @@
 - VirusTotal: 1 engine(s) flag this as malicious
 - LeakIX: 600 exposed service(s) and 138 leak(s) indexed on this IP. Context, not a verdict on this indicator
 - AbuseIPDB: no abuse reports on record
-- Spamhaus: listed (127[.]255[.]255[.]254)
 - RDAP: domain registered only 27 day(s) ago
 - urlscan.io: publicly scanned 1 time(s) before
 - Impersonation: rhbbank[.]pics contains "rhbbank" but is not an official RHB domain (rhbgroup.com).

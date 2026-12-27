@@ -1,8 +1,9 @@
 # Fukuro Triage Report
 
 - **Indicator:** `hxxps://tng-pocket-claim[.]vxm-my[.]com/` (url)
-- **Verdict:** MALICIOUS (score -9)
+- **Verdict:** MALICIOUS (score -7)
 - **Generated:** 2026-12-03 11:45 UTC
+- **Corrected:** 2026-12-28. An earlier version said Spamhaus lists the server's IP address. That was a refused lookup, not a listing, so the line was removed and the score changed from -9 to -7. The verdict is the same.
 - **Sharing:** TLP:CLEAR (published publicly)
 - **Impersonates:** Touch 'n Go
 - **Resolves to:** `172[.]67[.]216[.]152`
@@ -11,7 +12,6 @@
 
 - Analyst confirmed this is a phishing page impersonating Touch 'n Go. This was a human decision, not detected automatically
 - LeakIX: 600 exposed service(s) and 125 leak(s) indexed on this IP. Context, not a verdict on this indicator
-- Spamhaus: listed (127[.]255[.]255[.]254)
 - urlscan.io: publicly scanned 1 time(s) before
 - Unusually many hyphens in the hostname
 - Impersonation: vxm-my[.]com contains "tng" but is not an official Touch 'n Go domain (touchngo.com.my).

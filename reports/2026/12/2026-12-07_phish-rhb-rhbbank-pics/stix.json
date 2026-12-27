@@ -76,14 +76,14 @@
       "type": "indicator",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-28T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ],
       "id": "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
       "name": "url: https://rhbbank.pics/",
-      "description": "Investigated indicator. Fukuro verdict: malicious (score -9)",
+      "description": "Investigated indicator. Fukuro verdict: malicious (score -7)",
       "indicator_types": [
         "malicious-activity"
       ],

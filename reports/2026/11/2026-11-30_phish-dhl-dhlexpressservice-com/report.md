@@ -1,8 +1,9 @@
 # Fukuro Triage Report
 
 - **Indicator:** `dhlexpressservice[.]com` (domain)
-- **Verdict:** MALICIOUS (score -37)
+- **Verdict:** MALICIOUS (score -35)
 - **Generated:** 2026-11-30 13:34 UTC
+- **Corrected:** 2026-12-28. An earlier version said Spamhaus lists the server's IP address. That was a refused lookup, not a listing, so the line was removed and the score changed from -37 to -35. The verdict is the same.
 - **Sharing:** TLP:CLEAR (published publicly)
 - **Impersonates:** DHL
 - **Resolves to:** `74[.]50[.]90[.]187`
@@ -15,7 +16,6 @@
 - Cloudflare security DNS blocks this domain (malware or phishing category)
 - LeakIX: 516 exposed service(s) and 10 leak(s) indexed on this IP. Context, not a verdict on this indicator
 - AbuseIPDB: no abuse reports on record
-- Spamhaus: listed (127[.]255[.]255[.]254)
 - RDAP: domain registered only 4 day(s) ago
 - urlscan.io: publicly scanned 6 time(s) before
 - Impersonation: dhlexpressservice[.]com contains "dhlexpress" but is not an official DHL domain (dhl.com).

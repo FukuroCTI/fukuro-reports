@@ -1,8 +1,9 @@
 # Fukuro Triage Report
 
 - **Indicator:** `hxxp://microsoft[.]o356[.]ee/0ekxrgqe64d9e4vz` (url)
-- **Verdict:** MALICIOUS (score -35)
+- **Verdict:** MALICIOUS (score -33)
 - **Generated:** 2026-12-01 23:29 UTC
+- **Corrected:** 2026-12-28. An earlier version said Spamhaus lists the server's IP address. That was a refused lookup, not a listing, so the line was removed and the score changed from -35 to -33. The verdict is the same.
 - **Sharing:** TLP:CLEAR (published publicly)
 - **Impersonates:** Microsoft
 - **Resolves to:** `46[.]226[.]143[.]54`
@@ -13,7 +14,6 @@
 - VirusTotal: 16 engine(s) flag this as malicious
 - OpenPhish: this exact URL is on the live phishing feed
 - LeakIX: 3 exposed service(s) indexed on this IP. Context, not a verdict on this indicator
-- Spamhaus: listed (127[.]255[.]255[.]254)
 - urlscan.io: publicly scanned 10 time(s) before
 - Impersonation: o356[.]ee contains "microsoft" but is not an official Microsoft domain (microsoft.com).
 - Landing page asks for a password while imitating Microsoft

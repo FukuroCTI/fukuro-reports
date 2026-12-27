@@ -1,8 +1,9 @@
 # Fukuro Triage Report
 
 - **Indicator:** `hxxps://microsoft[.]enterprisesupportcenter[.]com/?k=pQTn2VZ` (url)
-- **Verdict:** MALICIOUS (score -37)
+- **Verdict:** MALICIOUS (score -35)
 - **Generated:** 2026-12-18 00:14 UTC
+- **Corrected:** 2026-12-28. An earlier version said Spamhaus lists the server's IP address. That was a refused lookup, not a listing, so the line was removed and the score changed from -37 to -35. The verdict is the same.
 - **Sharing:** TLP:CLEAR (published publicly)
 - **Impersonates:** Microsoft
 - **Resolves to:** `13[.]249[.]96[.]43`
@@ -13,7 +14,6 @@
 - VirusTotal: 18 engine(s) flag this as malicious
 - OpenPhish: this exact URL is on the live phishing feed
 - AbuseIPDB: no abuse reports on record
-- Spamhaus: listed (127[.]255[.]255[.]254)
 - urlscan.io: publicly scanned 4 time(s) before
 - urlscan.io: this hostname is only ~0 day(s) old, despite enterprisesupportcenter[.]com being 6+ years old — possible subdomain abuse
 - Impersonation: enterprisesupportcenter[.]com contains "microsoft" but is not an official Microsoft domain (microsoft.com).
