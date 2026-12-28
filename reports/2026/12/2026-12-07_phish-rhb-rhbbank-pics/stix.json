@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--40858d66-b8af-5c75-8413-959dd851825b",
+  "id": "bundle--709800c5-6bfa-5441-90e1-9b1d85218b61",
   "objects": [
     {
       "type": "identity",
@@ -26,32 +26,7 @@
       "type": "attack-pattern",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "id": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
-      "name": "Phishing: Spearphishing Link",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1566.002",
-          "url": "https://attack.mitre.org/techniques/T1566/002/"
-        }
-      ],
-      "kill_chain_phases": [
-        {
-          "kill_chain_name": "mitre-attack",
-          "phase_name": "initial-access"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -76,14 +51,14 @@
       "type": "indicator",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-28T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ],
       "id": "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
       "name": "url: https://rhbbank.pics/",
-      "description": "Investigated indicator. Fukuro verdict: malicious (score -7)",
+      "description": "Investigated indicator. Fukuro verdict: malicious (score -5)",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -100,7 +75,7 @@
       "type": "indicator",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -124,7 +99,7 @@
       "type": "indicator",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -149,7 +124,7 @@
       "type": "indicator",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -174,7 +149,7 @@
       "type": "indicator",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -199,21 +174,7 @@
       "type": "relationship",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
-      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ],
-      "id": "relationship--91af9c4c-4c1c-504a-967e-3a3abd986296",
-      "relationship_type": "indicates",
-      "source_ref": "indicator--ae08e57c-7f0c-5726-a0c3-bd45edcd4560",
-      "target_ref": "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -227,13 +188,13 @@
       "type": "report",
       "spec_version": "2.1",
       "created": "2026-12-07T00:00:00.000Z",
-      "modified": "2026-12-07T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ],
       "id": "report--3a74c152-0dbf-5295-9d54-8aa9b2c099db",
-      "name": "Phishing lure impersonating RHB",
+      "name": "Fake company site using the name of RHB",
       "published": "2026-12-07T00:00:00.000Z",
       "report_types": [
         "threat-report"
@@ -244,7 +205,6 @@
         "indicator--d1104192-33e5-5383-95a3-bf83d0d2828d",
         "indicator--c0278419-e7ec-5eeb-98b9-520458e3ed7b",
         "indicator--89674324-6ac2-5627-8651-7621e7078caf",
-        "attack-pattern--4328b2be-f505-5081-aa64-bdc900ae653e",
         "attack-pattern--50f44006-0871-597c-a7be-0c78c507e80a"
       ]
     }

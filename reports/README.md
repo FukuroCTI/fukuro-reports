@@ -8,7 +8,7 @@ Threat hunting reports on IPs, domains, URLs, file hashes and QR codes, newest f
 
 | Date | Finding | Subject | Verdict | Report |
 | --- | --- | --- | --- | --- |
-| 2026-12-07 | Phishing lure impersonating RHB | `rhbbank[.]pics` | malicious | [report](2026/12/2026-12-07_phish-rhb-rhbbank-pics/report.md) |
+| 2026-12-07 | Fake company site using the name of RHB | `rhbbank[.]pics` | malicious | [report](2026/12/2026-12-07_phish-rhb-rhbbank-pics/report.md) |
 | 2026-12-03 | Phishing lure impersonating Touch 'n Go | `vxm-my[.]com` | malicious | [report](2026/12/2026-12-03_phish-touch-n-go-vxm-my-com/report.md) |
 | 2026-11-30 | Phishing lure impersonating DHL | `dhlexpressservice[.]com` | malicious | [report](2026/11/2026-11-30_phish-dhl-dhlexpressservice-com/report.md) |
 | 2026-10-13 | Suspicious url | `gmi[.]edu[.]my` | suspicious | [report](2026/10/2026-10-13_url-gmi-edu-my/report.md) |

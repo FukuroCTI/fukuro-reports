@@ -5,7 +5,7 @@
 rule Fukuro_Phish_RHB_rhbbank_pics
 {
     meta:
-        description = "Phishing lure impersonating RHB (rhbbank.pics)"
+        description = "Fake company site using the name of RHB (rhbbank.pics)"
         author = "Fukuro"
         date = "2026-12-07"
         verdict = "malicious"
