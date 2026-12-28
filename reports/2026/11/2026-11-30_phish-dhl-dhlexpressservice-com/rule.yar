@@ -5,7 +5,7 @@
 rule Fukuro_Phish_DHL_dhlexpressservice_com
 {
     meta:
-        description = "Phishing lure impersonating DHL (dhlexpressservice.com)"
+        description = "Fake company site using the name of DHL (dhlexpressservice.com)"
         author = "Fukuro"
         date = "2026-11-30"
         verdict = "malicious"
