@@ -1,0 +1,146 @@
+{
+  "type": "bundle",
+  "id": "bundle--19c740c9-4116-5eae-b293-6673e34930ca",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "FukuroCTI",
+      "identity_class": "individual"
+    },
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+      "created": "2017-01-20T00:00:00.000Z",
+      "definition_type": "tlp",
+      "name": "TLP:WHITE",
+      "definition": {
+        "tlp": "white"
+      }
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--83dbba74-1c8c-510f-aa35-d23b484c3c5d",
+      "name": "domain: jtexpressepa.vip",
+      "description": "Investigated indicator. Fukuro verdict: suspicious (score -34)",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[domain-name:value = 'jtexpressepa.vip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-29T00:00:00.000Z",
+      "valid_until": "2027-03-29T00:00:00.000Z",
+      "confidence": 40,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--dd8f13f8-c880-589d-95e7-652e984e5aa6",
+      "name": "ipv4: 104.21.79.118",
+      "description": "Resolved IP of jtexpressepa.vip",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '104.21.79.118']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-29T00:00:00.000Z",
+      "valid_until": "2027-01-12T00:00:00.000Z",
+      "confidence": 30,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--5a3daa31-5620-5463-a900-9daa6469e678",
+      "name": "url: https://jtexpressepa.vip/",
+      "description": "Final landing page",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[url:value = 'https://jtexpressepa.vip/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-29T00:00:00.000Z",
+      "valid_until": "2027-01-28T00:00:00.000Z",
+      "confidence": 40,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--4f0c69c1-63be-5d30-80ee-a5ab7ca87f2d",
+      "name": "ipv4: 172.67.170.134",
+      "description": "Server IP of the landing page. Shared hosting and CDNs mean blocking it may hit other sites",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '172.67.170.134']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-29T00:00:00.000Z",
+      "valid_until": "2027-01-12T00:00:00.000Z",
+      "confidence": 30,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "report--e79f340f-adf8-5759-82b2-dad5e622da11",
+      "name": "Suspected phishing domain imitating J&T Express",
+      "published": "2026-12-29T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--83dbba74-1c8c-510f-aa35-d23b484c3c5d",
+        "indicator--dd8f13f8-c880-589d-95e7-652e984e5aa6",
+        "indicator--5a3daa31-5620-5463-a900-9daa6469e678",
+        "indicator--4f0c69c1-63be-5d30-80ee-a5ab7ca87f2d"
+      ]
+    }
+  ]
+}
