@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--bf788ad6-9d18-54c4-9d12-c5d78fb74d91",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "created": "2026-09-22T00:00:00.000Z",
+      "modified": "2026-09-22T00:00:00.000Z",
+      "name": "FukuroCTI",
+      "identity_class": "individual"
+    },
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+      "created": "2017-01-20T00:00:00.000Z",
+      "definition_type": "tlp",
+      "name": "TLP:WHITE",
+      "definition": {
+        "tlp": "white"
+      }
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--1789f977-fa70-5369-acbd-0ade237417b8",
+      "name": "domain: jtexpresseva.vip",
+      "description": "Investigated indicator. Fukuro verdict: suspicious (score -13)",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[domain-name:value = 'jtexpresseva.vip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-29T00:00:00.000Z",
+      "valid_until": "2027-03-29T00:00:00.000Z",
+      "confidence": 40,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--d2313e11-6c37-5506-bf4f-483cdce2a072",
+      "name": "ipv4: 104.21.77.37",
+      "description": "Resolved IP of jtexpresseva.vip",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '104.21.77.37']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-29T00:00:00.000Z",
+      "valid_until": "2027-01-12T00:00:00.000Z",
+      "confidence": 30,
+      "labels": [
+        "tlp:clear"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "indicator--46e8e607-ebe2-534f-bd78-fef864926304",
+      "name": "url: https://jtexpresseva.vip/",
+      "description": "Final landing page",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[url:value = 'https://jtexpresseva.vip/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-29T00:00:00.000Z",
+      "valid_until": "2027-01-28T00:00:00.000Z",
+      "confidence": 40,
+      "labels": [
+        "tlp:clear",
+        "landing-page"
+      ]
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "created": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-29T00:00:00.000Z",
+      "created_by_ref": "identity--d9938b23-4e15-5d59-94ec-aaca6a31d550",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ],
+      "id": "report--13ab33d1-d05d-5a92-a7de-9ae2ab56b306",
+      "name": "Suspected phishing domain imitating J&T Express",
+      "published": "2026-12-29T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--1789f977-fa70-5369-acbd-0ade237417b8",
+        "indicator--d2313e11-6c37-5506-bf4f-483cdce2a072",
+        "indicator--46e8e607-ebe2-534f-bd78-fef864926304"
+      ]
+    }
+  ]
+}
