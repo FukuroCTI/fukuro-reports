@@ -4,10 +4,11 @@ Threat hunting reports on IPs, domains, URLs, file hashes and QR codes, newest f
 
 <!-- fukuro-index:start -->
 
-**18 reports**, newest first.
+**19 reports**, newest first.
 
 | Date | Finding | Subject | Verdict | Report |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | Suspected phishing domain imitating J&T Express | `jtexpresserc[.]vip` | suspicious | [report](2026/12/2026-12-29_phish-j-t-express-jtexpresserc-vip/report.md) |
 | 2026-12-29 | Suspected phishing domain imitating J&T Express | `jtexpressepa[.]vip` | suspicious | [report](2026/12/2026-12-29_phish-j-t-express-jtexpressepa-vip/report.md) |
 | 2026-12-29 | Suspected phishing domain imitating J&T Express | `jtexpressevd[.]vip` | suspicious | [report](2026/12/2026-12-29_phish-j-t-express-jtexpressevd-vip/report.md) |
 | 2026-12-29 | Suspected phishing domain imitating J&T Express | `jtexpressevc[.]vip` | suspicious | [report](2026/12/2026-12-29_phish-j-t-express-jtexpressevc-vip/report.md) |
